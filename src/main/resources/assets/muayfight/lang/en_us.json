@@ -1,0 +1,13 @@
+{
+ "item.muayfight.muaythai": "muaythai",
+ "item.muayfight.jabs": "jabs",
+ "item.muayfight.roundhouse_kicks": "roundhouse kicks",
+ "item.muayfight.gazelle_punch": "gazelle punch",
+ "effect.muayfight.stun": "Stunned",
+ "itemGroup.muayfight": "Muay Fight",
+ "item.muayfight.kurestyle": "kurestyle",
+ "key.muayfight.dash": "Dash",
+ "key.categories.muayfight": "Muay Fight",
+ "item.muayfight.jawbreaker": "jawbreaker",
+ "item.muayfight.takewondostyle": "takewondostyle"
+}
